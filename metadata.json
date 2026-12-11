@@ -1,0 +1,6 @@
+{
+  "name": "AttritionLens – HR Attrition Story Desk",
+  "description": "An interactive HR analytics and retention story desk for diagnosing employee turnover, pinpointing high-attrition departments, and modeling retention interventions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
